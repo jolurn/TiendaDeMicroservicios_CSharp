@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Catalogo.API/Tienda.Catalogo.API.csproj" Id="fed685ef-24ed-466d-ad52-e943c600fdfb" />
+  <Project Path="Tienda.Carrito.API/Tienda.Carrito.API.csproj" Id="4120de25-1afe-4664-b6ba-81a79de4c19a" />
+  <Project Path="Tienda.Carrito.Core/Tienda.Carrito.Core.csproj" Id="632c7cfa-9c16-4702-b070-cb6e63782aba" />
+  <Project Path="Tienda.Carrito.Infr/Tienda.Carrito.Infr.csproj" Id="aa2d1704-ab39-47be-a57b-86623b60e5ef" />
+  <Project Path="Tienda.Catalogo.Core/Tienda.Catalogo.Core.csproj" Id="dc271ecc-81ac-4b4e-9bec-1af86ca8cbf4" />
+  <Project Path="Tienda.Catalogo.Infr/Tienda.Catalogo.Infr.csproj" Id="b553ab50-4a0e-4232-99e6-2115eb6b771f" />
+  <Project Path="Tienda.Gateway.API/Tienda.Gateway.API.csproj" Id="563254c9-bf0b-4e92-9c33-9396c333719a" />
+</Solution>

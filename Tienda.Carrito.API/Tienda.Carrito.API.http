@@ -1,0 +1,6 @@
+@Tienda.Carrito.API_HostAddress = http://localhost:5278
+
+GET {{Tienda.Carrito.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
