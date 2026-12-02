@@ -18,7 +18,10 @@ namespace Tienda.Carrito.API.Controllers
         /// <summary>
         /// Obtiene el carrito del usuario logueado.
         /// </summary>
+        /// <returns>Lista de ítems en el carrito.</returns>
         [HttpGet]
+        [ProducesResponseType(200)] // Éxito
+        [ProducesResponseType(401)] // Token ausente o inválido
         public async Task<IActionResult> Get()
         {
             int usuarioId = ObtenerUsuarioId();
@@ -29,7 +32,12 @@ namespace Tienda.Carrito.API.Controllers
         /// <summary>
         /// Agrega un producto al carrito (Verifica stock en el Catálogo).
         /// </summary>
+        /// <param name="request">Datos del producto a agregar.</param>
+        /// <returns>Mensaje de confirmación.</returns>
         [HttpPost]
+        [ProducesResponseType(200)] // Éxito
+        [ProducesResponseType(400)] // Stock insuficiente o DTO inválido
+        [ProducesResponseType(401)] // Token ausente
         public async Task<IActionResult> Post([FromBody] AgregarCarritoDTO request)
         {
             try
